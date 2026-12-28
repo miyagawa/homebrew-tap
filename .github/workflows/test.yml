@@ -1,0 +1,25 @@
+name: Test
+
+# Install each formula from this tap on a clean macOS and Linux runner, and run its test.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  install:
+    name: brew install (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    steps:
+      # in a tap repository, it also taps this checkout as miyagawa/tap
+      - uses: Homebrew/actions/setup-homebrew@master
+      - run: brew style miyagawa/tap
+      - run: brew install miyagawa/tap/caravan
+      - run: brew test miyagawa/tap/caravan
+      - run: caravan --version
+      - run: test -f "$(brew --prefix)/share/man/man1/caravan.1"
