@@ -17,7 +17,7 @@ jobs:
         os: [macos-latest, ubuntu-latest]
     steps:
       # in a tap repository, it also taps this checkout as miyagawa/tap
-      - uses: Homebrew/actions/setup-homebrew@master
+      - uses: Homebrew/actions/setup-homebrew@main
       - run: brew style miyagawa/tap
       - run: brew install miyagawa/tap/caravan
       - run: brew test miyagawa/tap/caravan
