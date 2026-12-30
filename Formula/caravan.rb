@@ -1,28 +1,28 @@
 class Caravan < Formula
   desc "Fast installer for Perl modules, with cpanm, cpm, Carton and Carmel built in"
   homepage "https://caravan.cpanmin.us"
-  version "1.0.2"
+  version "1.0.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/miyagawa/caravan/releases/download/v1.0.2/caravan-aarch64-apple-darwin.tar.gz"
-      sha256 "f4ecc7a5d6ae39a3058f8f4adbf1fe163edd600d6c8413232be6111578a30922"
+      url "https://github.com/miyagawa/caravan/releases/download/v1.0.3/caravan-aarch64-apple-darwin.tar.gz"
+      sha256 "611a015b34d7601b0f62de2c97f1c143aa2205d87f20bca70399ff7d367e27c7"
     end
     on_intel do
-      url "https://github.com/miyagawa/caravan/releases/download/v1.0.2/caravan-x86_64-apple-darwin.tar.gz"
-      sha256 "a93b188adafc415af072af017cc173bec45fe00df47df889ac4d7b9a7a05b83f"
+      url "https://github.com/miyagawa/caravan/releases/download/v1.0.3/caravan-x86_64-apple-darwin.tar.gz"
+      sha256 "6d3fa0be6888d3cd55d89ad7075010720b00b4c0cd504b7053be4001764795c8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miyagawa/caravan/releases/download/v1.0.2/caravan-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2df07bade73d5ae9d2915d582e2f0a74023398d4056aeda1a60382d1803a58b2"
+      url "https://github.com/miyagawa/caravan/releases/download/v1.0.3/caravan-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1b771a1837c7da98c1f2c9ba5d48ecd9c6cbfbf28f7567c85ce0a2a40c42a82d"
     end
     on_intel do
-      url "https://github.com/miyagawa/caravan/releases/download/v1.0.2/caravan-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "08fec5486810ad2d7f6e7af17479fac5981c66fec8e9f6d31477eccf88db8b83"
+      url "https://github.com/miyagawa/caravan/releases/download/v1.0.3/caravan-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "beecf5bfe78dc0cb16ecc299f00199de6aec5b554b335ec5d4d246b8d516fd1b"
     end
   end
 
